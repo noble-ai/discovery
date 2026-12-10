@@ -23,10 +23,6 @@ tags:
   - property-prediction
   - machine-learning
 
-supported_regions:
-  - eastus
-  - swedencentral
-  - uksouth
 
 compliance:
   soc2: false
